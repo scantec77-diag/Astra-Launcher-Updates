@@ -1,6 +1,10 @@
 {
   "channel": "stable",
-  "available": false,
+  "available": true,
   "packageName": "ar.scantec.astralauncher",
-  "message": "Primera versión estable en preparación."
+  "versionCode": 2,
+  "versionName": "0.1.1",
+  "apkPath": "apks/Astra-Launcher-v0.1.1.apk",
+  "sha256": "0365f48e889de498737467b8a51ff057cce479847527dcac4706cf8526f32c22",
+  "notes": "Canal estable, consulta al iniciar con Internet y cada seis horas mientras está activa, comprobación manual, aviso de versión instalada y nueva (NEW), descarga verificada e instalación con confirmación."
 }
