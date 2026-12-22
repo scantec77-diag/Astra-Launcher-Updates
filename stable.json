@@ -2,9 +2,9 @@
   "channel": "stable",
   "available": true,
   "packageName": "ar.scantec.astralauncher",
-  "versionCode": 8,
-  "versionName": "0.1.7",
-  "apkPath": "apks/Astra-Launcher-v0.1.7.apk",
-  "sha256": "4b1b2413c879cba3cb65a050785a85baaf95753a8a9de38bebebb61a9333a854",
-  "notes": "Instalador interno de actualizaciones: descarga en segundo plano tras pulsar Instalar, verificación de integridad y certificado, instalación mediante el sistema Android. Se conservan configuración y ventanas de aplicaciones."
+  "versionCode": 9,
+  "versionName": "0.1.8",
+  "apkPath": "apks/Astra-Launcher-v0.1.8.apk",
+  "sha256": "1c1e10ec0893c9f63c42fe101955a8597fbb172f27f6751db753993651d9361f",
+  "notes": "Prueba del instalador interno de actualizaciones. Sin cambios funcionales ni permisos adicionales respecto de 0.1.7."
 }
