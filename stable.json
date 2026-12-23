@@ -2,9 +2,9 @@
   "channel": "stable",
   "available": true,
   "packageName": "ar.scantec.astralauncher",
-  "versionCode": 11,
-  "versionName": "0.2.0",
-  "apkPath": "apks/Astra-Launcher-v0.2.0.apk",
-  "sha256": "745862ce2049f8886cd566f87fcbbca87288acc437fa470624930329a3f72499",
-  "notes": "Prueba gráfica: iconos en barra a pantalla completa, aviso solo si hay actualización, primera ilustración del Astra, velocímetro GPS, contadores diarios/mensuales e historial. Reanudación multimedia experimental. Waze integrado, OBD2/TPMS, voltaje y arranque ACC aún pendientes de validar."
+  "versionCode": 13,
+  "versionName": "0.2.2",
+  "apkPath": "apks/Astra-Launcher-v0.2.2.apk",
+  "sha256": "679967fcf942645be6ce97408e61a121213cb57fb919ccc9ef53d269190710f5",
+  "notes": "Prueba experimental Waze: solicita los límites del recuadro al abrir, girar o volver al escritorio; oculta controles del módulo y añade opciones reversibles. Android decide si acepta el ajuste y puede mantener la ventana sobre Configuración. Sin permisos nuevos; integración de ventana pendiente de prueba física."
 }
