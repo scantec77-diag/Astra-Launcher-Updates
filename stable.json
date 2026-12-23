@@ -2,9 +2,9 @@
   "channel": "stable",
   "available": true,
   "packageName": "ar.scantec.astralauncher",
-  "versionCode": 10,
-  "versionName": "0.1.9",
-  "apkPath": "apks/Astra-Launcher-v0.1.9.apk",
-  "sha256": "dcc258d809b4d1364800771b5e810a2835f4657a86d81e789cc680006fbd2daa",
-  "notes": "Prueba de escritorio HOME, dos páginas configurables, GPS, registro de vehículo, clima por Wi-Fi y bienvenida. OBD2/TPMS y Astra Connect sin conexión; integración de hardware, arranque de radio, ventanas externas y funciones ADB pendientes de validar."
+  "versionCode": 11,
+  "versionName": "0.2.0",
+  "apkPath": "apks/Astra-Launcher-v0.2.0.apk",
+  "sha256": "745862ce2049f8886cd566f87fcbbca87288acc437fa470624930329a3f72499",
+  "notes": "Prueba gráfica: iconos en barra a pantalla completa, aviso solo si hay actualización, primera ilustración del Astra, velocímetro GPS, contadores diarios/mensuales e historial. Reanudación multimedia experimental. Waze integrado, OBD2/TPMS, voltaje y arranque ACC aún pendientes de validar."
 }
