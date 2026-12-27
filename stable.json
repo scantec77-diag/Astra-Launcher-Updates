@@ -2,9 +2,9 @@
   "channel": "stable",
   "available": true,
   "packageName": "ar.scantec.astralauncher",
-  "versionCode": 14,
-  "versionName": "0.2.3",
-  "apkPath": "apks/Astra-Launcher-v0.2.3.apk",
-  "sha256": "58c06c5a9df6a7d46a6ba3aed6e1140ea8e48cf4971c7253cbb69bb5e383f1e9",
-  "notes": "Prueba opcional de accesibilidad para Waze, sin ADB. Requiere habilitación manual: diagnóstico de ventana, intento explícito de moverla y opción experimental de minimizar con controles reconocidos. No guarda ni envía texto de pantalla. El redimensionamiento y compatibilidad con Samsung/K2401 están pendientes de prueba física."
+  "versionCode": 15,
+  "versionName": "0.2.4",
+  "apkPath": "apks/Astra-Launcher-v0.2.4.apk",
+  "sha256": "7d157c5d425094508ad2f28f2d80e81e1f24b32872f302b848886fb5a522a9c0",
+  "notes": "Prueba experimental ActivityView para Waze y myTuner: contenedores integrados, diagnóstico por app y opción de volver al modo anterior. Compatibilidad pendiente de prueba física. No requiere root ni ADB para intentar la prueba."
 }
