@@ -2,9 +2,9 @@
   "channel": "stable",
   "available": true,
   "packageName": "ar.scantec.astralauncher",
-  "versionCode": 15,
-  "versionName": "0.2.4",
-  "apkPath": "apks/Astra-Launcher-v0.2.4.apk",
-  "sha256": "7d157c5d425094508ad2f28f2d80e81e1f24b32872f302b848886fb5a522a9c0",
-  "notes": "Prueba experimental ActivityView para Waze y myTuner: contenedores integrados, diagnóstico por app y opción de volver al modo anterior. Compatibilidad pendiente de prueba física. No requiere root ni ADB para intentar la prueba."
+  "versionCode": 16,
+  "versionName": "0.2.5",
+  "apkPath": "apks/Astra-Launcher-v0.2.5.apk",
+  "sha256": "4c40b255618ac9a13e3d3e6a6f6dacaf23c09614b6a6890172039c529e465099",
+  "notes": "Prueba experimental ActivityView: espera de layout y superficie, diagnóstico por aplicación y reintento manual; apertura normal manual cuando ActivityView no es compatible. La integración dentro del mosaico sigue pendiente de validación física."
 }
